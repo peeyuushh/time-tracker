@@ -1,0 +1,7 @@
+pynput
+pywin32
+pystray
+Pillow
+fastapi
+uvicorn
+sqlalchemy
